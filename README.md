@@ -220,6 +220,7 @@ A curated list of 🕵️‍♂️ penetration testing and ethical hacking tools
 - 📝 [**Httpx**](https://github.com/projectdiscovery/httpx) – Fast HTTP probing.
 - 🌐 [**FFUF**](https://github.com/ffuf/ffuf) – Fast web fuzzer.
 - 🧑‍💻 [**WhatWeb**](https://github.com/urbanadventurer/WhatWeb) – Identify web technologies.
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous AI penetration testing platform: 50+ offensive tools across web, cloud, AD and Kubernetes, self-hosted, the model never receives your real IPs or credentials.
 - 🛠️ [**Nuclei**](https://github.com/projectdiscovery/nuclei) – Vulnerability scanning and templating.
 - 🧑‍💻 [**XSStrike**](https://github.com/s0md3v/XSStrike) – XSS detection and exploitation.
 - 🐞 [**Commix**](https://github.com/commixproject/commix) – Automated command injection.
